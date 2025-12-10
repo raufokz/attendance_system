@@ -7,6 +7,13 @@
 
 require('./bootstrap');
 
+/**
+ * Initialize Vercel Speed Insights for performance monitoring
+ * This must run on the client side only
+ */
+const { injectSpeedInsights } = require('@vercel/speed-insights');
+injectSpeedInsights();
+
 window.Vue = require('vue');
 
 /**
